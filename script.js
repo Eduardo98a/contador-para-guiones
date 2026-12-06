@@ -1,5 +1,4 @@
 const caja = document.getElementById("guion");
-const boton = document.getElementById("btn");
 const salida = document.getElementById("resultado");
 
 function cont_p(caja){
@@ -16,8 +15,12 @@ function cont_segundos(caja){
     const estimado = cont_p(caja) / 2.5
     return Math.round(estimado)
 }
+document.addEventListener("DOMContentLoaded", () => {
 
-boton.addEventListener("click", () => {
+  salida.textContent = "Palabras: 0 " + "-------  Estimado: 0 segundos" 
+});
+
+caja.addEventListener("input", () => {
 
   salida.textContent = "Palabras: " + cont_p(caja) + ".  -------  Estimado: " + cont_segundos(caja) + " segundos";
 });
