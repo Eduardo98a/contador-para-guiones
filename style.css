@@ -1,6 +1,32 @@
 #titulo{
-    color : blue
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.05);
+    height: 45px;
+    width:  500px;
+    color : rgb(0, 0, 0);
+    border: 5px black solid;
+    padding: 5px 5px 5px 5px; 
+    text-shadow: 3px 3px 3px gray;
+    font-family: "Archivo Black", sans-serif;
+    font-weight: 400;
+    font-style: normal; 
 }
+
 #resultado{
-    color:rgb(120, 82, 255)
+    color:rgb(55, 0, 255);
+    background-color: rgba(0, 0, 0, 0.05);
+    
+}
+
+a:link{
+    color:aqua;
+}
+a:visited{
+    color: rgb(193, 128, 255);
+}
+a:hover{
+    color:yellow;
+}
+a:active{
+    color: aquamarine;
 }
