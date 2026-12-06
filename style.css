@@ -1,11 +1,28 @@
+/* *{outline: 1px solid red;} */
+
+/* #contenedor{
+     max-width: 600px;
+    margin: 0 auto;
+    text-align: center;
+} */
+
+
+body{
+    min-height: 100vh;
+    margin: 0;
+    background: linear-gradient(rgb(255, 255, 255), rgb(111, 137, 255)   );
+}
+
 #titulo{
     text-align: center;
-    background-color: rgba(0, 0, 0, 0.05);
+    margin-left: auto;
+    margin-right: auto;
+    background-color: rgba(0, 0, 0, 0.00); 
     height: 45px;
     width:  500px;
     color : rgb(0, 0, 0);
     border: 5px black solid;
-    padding: 5px 5px 5px 5px; 
+    padding: 5px 5px 5px 5px;  
     text-shadow: 3px 3px 3px gray;
     font-family: "Archivo Black", sans-serif;
     font-weight: 400;
@@ -15,14 +32,17 @@
 #resultado{
     color:rgb(55, 0, 255);
     background-color: rgba(0, 0, 0, 0.05);
-    
 }
+/* #resultado:hover{
+    color: rgb(0, 0, 157)
+} */
+
 
 a:link{
     color:aqua;
 }
 a:visited{
-    color: rgb(193, 128, 255);
+    color: rgb(132, 0, 255);
 }
 a:hover{
     color:yellow;
@@ -30,3 +50,27 @@ a:hover{
 a:active{
     color: aquamarine;
 }
+#guion{
+    color: gray;
+    
+}
+#guion:hover{
+    color:rgb(0, 0, 0);
+    background-color: rgb(242, 242, 242);
+}
+
+textarea{
+    display:block;
+    width: 500px;
+    height: 100px;
+    margin-right: auto;
+    margin-left:auto;
+    
+}
+textarea::-webkit-scrollbar{
+    width:0px;
+}
+
+/* p{
+    text-align: center;
+} */
